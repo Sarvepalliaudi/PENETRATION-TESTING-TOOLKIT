@@ -158,6 +158,12 @@ python toolkit.py localhost 1-100
 - Typical 1000-port scan: 60-120 seconds
 - Web interface: Real-time progress updates
 
+## output 
+<img width="1919" height="1079" alt="Image" src="https://github.com/user-attachments/assets/fdd184e3-47f9-4f04-a0b5-ce940b8d88c0" />
+
+<img width="1919" height="1027" alt="Image" src="https://github.com/user-attachments/assets/6d495ed0-c9e6-4b60-afe3-053f85090f51" />
+
+<img width="1919" height="1066" alt="Image" src="https://github.com/user-attachments/assets/61163382-058a-45ed-9659-f44f39249cf4" />
 ## Support & Documentation
 
 For more information, refer to individual module documentation in the code comments.
